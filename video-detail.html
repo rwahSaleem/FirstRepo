@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/languagePicker.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://kit.fontawesome.com/b52d2b6daa.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="detail-dashboard">
+    <header>
+        <div class="header py-3 px-3">
+            <div class="row align-items-center">
+                <div class="col-2 d-flex gap-4 align-items-center">
+                    <div class="back_btn">
+                        <i class="fa-solid fa-arrow-left fs-6"></i>
+                    </div>
+                    <div class="logo">
+                        <img src="images/dashboard_logo.png" alt="">
+                    </div>
+                </div>
+                <div class="col-8 d-flex align-items-center justify-content-center">
+                    <form class="form-inline my-2 my-lg-0 w-30 dashboard-search-form">
+                        <input class="form-control mr-sm-2 p-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn search-btn my-2 my-sm-0" type="submit"><i
+                                class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+                <div class="col-2 d-flex align-items-center gap-2 justify-content-end">
+                    <!-- <div class="language-picker language-picker--flags js-language-picker"
+                            data-trigger-class="li4-btn li4-btn--subtle js-tab-focus">
+                            <form action="" class="language-picker__form">
+                                <label for="language-picker-select">Select your language</label>
+
+                                <select name="language-picker-select" id="language-picker-select">
+                                    <option lang="de" value="deutsch">Deutsch</option>
+                                    <option lang="en" value="english" selected>English</option>
+                                    <option lang="fr" value="francais">Français</option>
+                                    <option lang="it" value="italiano">Italiano</option>
+                                </select>
+                            </form>
+                        </div>
+                        <button type="button" class="btn btn-primary header-btn bg px-5">Login</button> -->
+                    <div
+                        class="user d-flex align-items-center justify-content-center gap-2 rounded p-2 bg-white border-1">
+                        <img src="images/user.png" alt="">
+                        <span class="fs-6">Muhammad Hafiz</span>
+                    </div>
+                    <div class="notification rounded p-2 bg-white border-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M9.13158 19.2C9.76 19.6976 10.5905 20 11.5 20C12.4095 20 13.24 19.6976 13.8684 19.2M4.02369 13.9152C3.85553 14.9976 4.60632 15.7488 5.52527 16.1232C9.04869 17.5592 13.9513 17.5592 17.4747 16.1232C18.3937 15.7488 19.1445 14.9976 18.9763 13.9152C18.8737 13.2496 18.3629 12.696 17.9847 12.1552C17.4897 11.4376 17.4408 10.656 17.44 9.8232C17.4408 6.608 14.7818 4 11.5 4C8.21816 4 5.55921 6.608 5.55921 9.824C5.55921 10.656 5.51027 11.4384 5.01448 12.1552C4.63711 12.696 4.12711 13.2496 4.02369 13.9152Z"
+                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-fluid video-detail">
+            <div class="row pt-1 px-3 align-items-start">
+                <div class="video-prev col-9 p-3 py-0 px-0">
+                    <img src="images/thumbnail-bg.jpg" alt="" class="w-100">
+                    <h2 class="title fs-4 pt-3 px-2">
+                        100 days of code: the complete python pro edition
+                    </h2>
+                    <div class="details d-flex pt-2 px-2 justify-content-between">
+                        <div class="col-3">
+                            <p class="fs-6 mb-1">Stephen Maarek | English learner </p>
+                            <p class="fs-6">100k views . 3 months ago</p>
+                        </div>
+                        <div class="col-6">
+                            <ul class="action_btns d-flex gap-4 py-2 justify-content-end">
+                                <li><a href=""
+                                        class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <rect width="24" height="24" rx="5" fill="white" />
+                                            <path
+                                                d="M12 5C8.19038 5 5 7.6416 5 10.98C5 12.5556 5.73177 13.969 6.88462 15.0261C6.74444 15.3799 6.54547 15.7092 6.29554 16.0011C5.96427 16.3891 5.59833 16.7483 5.20192 17.0744C5.11497 17.1418 5.05181 17.2335 5.02117 17.337C4.99052 17.4406 4.9939 17.5507 5.03083 17.6523C5.06776 17.7538 5.13643 17.8419 5.22735 17.9041C5.31828 17.9664 5.42698 17.9999 5.53846 18C6.73115 18 7.58892 17.987 8.36538 17.7889C9.06 17.611 9.65715 17.2387 10.2667 16.7161C10.8213 16.8446 11.3937 16.96 12 16.96C15.8096 16.96 19 14.3184 19 10.98C19 7.6416 15.8096 5 12 5ZM12 6.04C15.2981 6.04 17.9231 8.2864 17.9231 10.98C17.9231 13.6736 15.2981 15.92 12 15.92C11.4136 15.92 10.8046 15.8222 10.25 15.6761C10.1613 15.6546 10.0684 15.6552 9.98003 15.678C9.89166 15.7007 9.81075 15.7448 9.74492 15.8061C9.13915 16.3672 8.69277 16.6288 8.09615 16.7811C7.82154 16.8513 7.29169 16.8347 6.918 16.8628C6.99338 16.7806 7.06392 16.7369 7.13715 16.6511C7.56038 16.1519 7.94646 15.6241 8.06277 15.0261C8.07879 14.9364 8.07011 14.8441 8.03761 14.7586C8.0051 14.6731 7.9499 14.5973 7.87754 14.5389C6.74946 13.6393 6.07692 12.3783 6.07692 10.98C6.07692 8.2864 8.70192 6.04 12 6.04ZM10.9737 8.07112C10.8789 8.09166 10.7917 8.13658 10.7212 8.20112L9.91346 8.93276L10.6372 9.69612L11.2763 9.11112H12.5718L13.0769 9.6644V10.4283L11.6968 11.3216C11.6231 11.3702 11.563 11.4356 11.5219 11.5121C11.4808 11.5886 11.4601 11.6738 11.4615 11.76V12.8H12.5385V12.0522L13.9185 11.1589C13.9924 11.1103 14.0526 11.0448 14.0936 10.9682C14.1347 10.8915 14.1554 10.8063 14.1538 10.72V9.46888C14.1531 9.3432 14.1053 9.22202 14.0192 9.12776L13.2115 8.25C13.1613 8.19415 13.0993 8.14931 13.0296 8.11846C12.96 8.08761 12.8843 8.07147 12.8077 8.07112H11.0911C11.0521 8.06699 11.0127 8.06699 10.9737 8.07112ZM11.4615 13.32V14.36H12.5385V13.32H11.4615Z"
+                                                fill="black" />
+                                        </svg> Ask Teacher</a></li>
+                                <li><a href=""
+                                        class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <rect width="24" height="24" rx="5" fill="white" />
+                                            <path
+                                                d="M14.5 9.5H15.75C16.0815 9.5 16.3995 9.6317 16.6339 9.86612C16.8683 10.1005 17 10.4185 17 10.75V16.75C17 17.0815 16.8683 17.3995 16.6339 17.6339C16.3995 17.8683 16.0815 18 15.75 18H8.25C7.91848 18 7.60054 17.8683 7.36612 17.6339C7.1317 17.3995 7 17.0815 7 16.75V10.75C7 10.4185 7.1317 10.1005 7.36612 9.86612C7.60054 9.6317 7.91848 9.5 8.25 9.5H9.5M14.5 7.5L12 5M12 5L9.5 7.5M12 5V13.5312"
+                                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg> Share with others</a></li>
+                                <li><a href=""
+                                        class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                            xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            viewBox="0 0 24 24" fill="none">
+                                            <rect width="24" height="24" rx="5" fill="white" />
+                                            <path
+                                                d="M7 8.36126V15.3602C7 16.3644 7 16.8669 7.17 17.1739C7.32379 17.4517 7.57227 17.6796 7.88031 17.8255C8.18835 17.9714 8.54038 18.0279 8.88667 17.9871C9.27 17.9428 9.74167 17.6639 10.685 17.1068L10.6875 17.1053C11.0617 16.8839 11.2483 16.774 11.4442 16.7127C11.8036 16.6002 12.1956 16.6002 12.555 16.7127C12.7508 16.774 12.9383 16.8846 13.3142 17.1068C14.2583 17.6639 14.7308 17.9421 15.1142 17.9871C15.4603 18.0278 15.8122 17.9712 16.12 17.8253C16.4279 17.6794 16.6763 17.4515 16.83 17.1739C17 16.8669 17 16.3644 17 15.3602V8.35904C17 7.53408 17 7.12086 16.8183 6.80578C16.6583 6.52799 16.4031 6.30222 16.0892 6.16086C15.7333 6 15.2667 6 14.3333 6H9.66667C8.73333 6 8.26667 6 7.91 6.16086C7.59641 6.30235 7.34145 6.5281 7.18167 6.80578C7 7.1216 7 7.53482 7 8.36126Z"
+                                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg> Save for Later</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="description p-4 bg-white">
+                        <p class="fs-8 fw-mid text-black">Class Details</p>
+                        <p class="fs-8 lh-lg text-black">Download the free PDF worksheet for this lesson here:
+                            https://speakenglishwithvanessa.ck.pa...
+
+                            Download my free e-book: "5 Steps To Becoming A Confident English Speaker"
+                            http://www.speakenglishwithvanessa.co...
+                            more</p>
+                    </div>
+                    <p class="fs-5 fw-bold px-2 text-black pt-4">20 Comments</p>
+                    <div class="add-comment d-flex px-2 gap-3 align-items-center">
+                        <img src="images/user1.png" alt="">
+                        <span class="fs-6">Add question...</span>
+                    </div>
+                    <div class="all-comments pb-3">
+                        <div class="comment d-flex px-2 gap-3 align-items-center pt-3">
+                            <img src="images/user2.png" alt="">
+                            <span class="fs-6 text-black">Brilliant course and good taught by Stephen</span>
+                        </div>
+                        <div class="comment d-flex px-2 gap-3 align-items-center pt-3">
+                            <img src="images/user2.png" alt="">
+                            <span class="fs-6 text-black">Brilliant course and good taught by Stephen</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 bg-white sidebar-playlist px-3 p-3">
+                    <div class="playlist-video">
+                        <video src="images/playlist.webm" autoplay muted loop></video>
+                        <p class="fs-2 lh-1 text-white fw-bold">100 days of code: the complete python pro edition</p>
+                        <span class="label d-flex gap-2 align-items-center text-white px-2 py-1"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19"
+                                fill="none">
+                                <circle cx="9.5" cy="9.5" r="9.5" fill="white" />
+                            </svg> LIVE</span>
+                    </div>
+                    <p class="px-2 pt-3 fs-6 fw-bold text-black mb-0">Mathematics form 4</p>
+                    <hr class="mt-2">
+                    <p class="px-2 pt-1 fs-6 fw-bold text-black mb-0">Section 1: Quadratic functions and equations  in One Variable</p>
+                    <p class="px-2 my-4 d-flex align-items-center gap-2 fs-6 fw-mid"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                        <path d="M0.666667 0H11.3333C11.5101 0 11.6797 0.0702379 11.8047 0.195262C11.9298 0.320286 12 0.489856 12 0.666667V11.3333C12 11.5101 11.9298 11.6797 11.8047 11.8047C11.6797 11.9298 11.5101 12 11.3333 12H0.666667C0.489856 12 0.320286 11.9298 0.195262 11.8047C0.0702379 11.6797 0 11.5101 0 11.3333V0.666667C0 0.489856 0.0702379 0.320286 0.195262 0.195262C0.320286 0.0702379 0.489856 0 0.666667 0ZM1.33333 1.33333V10.6667H10.6667V1.33333H1.33333ZM5.33533 8.66667L2.50667 5.838L3.44933 4.89533L5.33533 6.78133L9.10667 3.01L10.0493 3.95267L5.33533 8.66667Z" fill="black"/>
+                      </svg> Introduction to Quadratic Functions</p>
+                    <p class="px-2 my-4 d-flex align-items-center gap-2 fs-6 fw-mid"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                        <path d="M0.666667 0H11.3333C11.5101 0 11.6797 0.0702379 11.8047 0.195262C11.9298 0.320286 12 0.489856 12 0.666667V11.3333C12 11.5101 11.9298 11.6797 11.8047 11.8047C11.6797 11.9298 11.5101 12 11.3333 12H0.666667C0.489856 12 0.320286 11.9298 0.195262 11.8047C0.0702379 11.6797 0 11.5101 0 11.3333V0.666667C0 0.489856 0.0702379 0.320286 0.195262 0.195262C0.320286 0.0702379 0.489856 0 0.666667 0ZM1.33333 1.33333V10.6667H10.6667V1.33333H1.33333ZM5.33533 8.66667L2.50667 5.838L3.44933 4.89533L5.33533 6.78133L9.10667 3.01L10.0493 3.95267L5.33533 8.66667Z" fill="black"/>
+                      </svg> Graphs of Quadratic Functions: Shape and Vertex</p>
+                    <p class="px-2 my-4 d-flex align-items-center gap-2 fs-6 fw-mid"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                        <path d="M0.666667 0H11.3333C11.5101 0 11.6797 0.0702379 11.8047 0.195262C11.9298 0.320286 12 0.489856 12 0.666667V11.3333C12 11.5101 11.9298 11.6797 11.8047 11.8047C11.6797 11.9298 11.5101 12 11.3333 12H0.666667C0.489856 12 0.320286 11.9298 0.195262 11.8047C0.0702379 11.6797 0 11.5101 0 11.3333V0.666667C0 0.489856 0.0702379 0.320286 0.195262 0.195262C0.320286 0.0702379 0.489856 0 0.666667 0ZM1.33333 1.33333V10.6667H10.6667V1.33333H1.33333ZM5.33533 8.66667L2.50667 5.838L3.44933 4.89533L5.33533 6.78133L9.10667 3.01L10.0493 3.95267L5.33533 8.66667Z" fill="black"/>
+                      </svg> Roots of Quadratic Equations: Factorize Method</p>
+                    <p class="px-2 my-4 d-flex align-items-center gap-2 fs-6 fw-mid"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                        <path d="M0.666667 0H11.3333C11.5101 0 11.6797 0.0702379 11.8047 0.195262C11.9298 0.320286 12 0.489856 12 0.666667V11.3333C12 11.5101 11.9298 11.6797 11.8047 11.8047C11.6797 11.9298 11.5101 12 11.3333 12H0.666667C0.489856 12 0.320286 11.9298 0.195262 11.8047C0.0702379 11.6797 0 11.5101 0 11.3333V0.666667C0 0.489856 0.0702379 0.320286 0.195262 0.195262C0.320286 0.0702379 0.489856 0 0.666667 0ZM1.33333 1.33333V10.6667H10.6667V1.33333H1.33333ZM5.33533 8.66667L2.50667 5.838L3.44933 4.89533L5.33533 6.78133L9.10667 3.01L10.0493 3.95267L5.33533 8.66667Z" fill="black"/>
+                      </svg> Roots of Quadratic Equations: Completing the Square</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/languagePicker.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/tab.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        formPrevent();
+    </script>
+</body>
+
+</html>

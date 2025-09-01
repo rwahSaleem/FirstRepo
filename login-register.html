@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/languagePicker.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://kit.fontawesome.com/b52d2b6daa.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body>
+    <main class="login-register w-100 h-100 d-flex justify-content-start align-items-center">
+        <div class="back">
+            <i class="fa-solid fa-arrow-left"></i>
+        </div>
+        <div class="container">
+            <div class="row justify-content-start align-items-center">
+                <div class="col-5">
+                    <img src="images/loading.gif" alt="" class="loading_img">
+                    <h2 class="mb-4 display-2 lh-1 fw-extra mt-4 text-white">Find your desired level to start.</h2>
+                    <p class="mt-4 fs-4 text-white">Tell us how you’d like to learn to get a personalized choice of
+                        tutors</p>
+                    <form class="first-submit">
+                        <label class="mt-4 mb-3 fs-6 fw-light text-white" for="exampleFormControlSelect2">On which level
+                            you are?</label>
+                        <div class="form-group level-select">
+                            <select class="level-select form-control form-control-lg fw-bold py-7"
+                                id="exampleFormControlSelect2">
+                                <option>Select Level</option>
+                            </select>
+                        </div>
+                        <div class="form-group subject-select mt-5">
+                            <select class="subject-select form-control form-control-lg fw-bold py-7"
+                                id="exampleFormControlSelect2">
+                                <option>Select Level</option>
+                            </select>
+                        </div>
+                        <a class="btn btn-primary mt-3 w-100 p-2 fs-5 fw-mid bg-black border-0 rounded py-7"
+                            id="first-submit">Submit</a>
+                    </form>
+
+                    <form action="" class="signup banner_form">
+                        <h3 class="mb-2 fs-1 lh-1 fw-extra mt-4 text-black">All set! Sign up to meet the best tutors for you.</h3>
+                        <p class="mt-1 mb-4 fs-4 text-start">Already have an account? <a href="#">Log in</a></p>
+                        <div class="social_login">
+                            <div class="google">
+                                <img src="images/google.svg" alt="">
+                                <span>Continue with Google</span>
+                            </div>
+                            <div class="facebook">
+                                <img src="images/facebook.svg" alt="">
+                                <span>Continue with Facebook</span>
+                            </div>
+                        </div>
+                        <div class="or">
+                            <span class="divider"></span>
+                            <span>or</span>
+                            <span class="divider"></span>
+                        </div>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Your Password">
+                        <!-- <div class="remember">
+                            <input type="checkbox" id="remember" class="p-0">
+                            <label for="checkbox">Remember Me</label>
+                        </div> -->
+                        <div class="form-check remember">
+                            <input class="form-check-input p-2" type="checkbox" value="" id="remember">
+                            <label class="form-check-label mt-1" for="remember">
+                                Remember Me
+                            </label>
+                          </div>
+                        <input type="submit" value="Sign Up">
+                        <p class="content">By clicking Continue or Sign up, you agree to Learnest <a href="">Terms of Use</a>,
+                            including <a href="">Subscription Terms</a> and <a href="">Privacy Policy</a></p>
+                    </form>
+                </div>
+                <!-- <div class="col-6">
+
+                </div> -->
+            </div>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/languagePicker.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/tab.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        formPrevent();
+    </script>
+</body>
+
+</html>

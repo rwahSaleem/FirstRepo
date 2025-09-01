@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/languagePicker.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://kit.fontawesome.com/b52d2b6daa.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="dashboard">
+    <header>
+        <div class="header py-3 px-3">
+            <div class="row align-items-center">
+                <div class="col-2 d-flex gap-4 align-items-center">
+                    <div class="back_btn">
+                        <i class="fa-solid fa-arrow-left fs-6"></i>
+                    </div>
+                    <div class="logo">
+                        <img src="images/dashboard_logo.png" alt="">
+                    </div>
+                </div>
+                <div class="col-8 d-flex align-items-center justify-content-center">
+                    <form class="form-inline my-2 my-lg-0 w-30 dashboard-search-form">
+                        <input class="form-control mr-sm-2 p-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn search-btn my-2 my-sm-0" type="submit"><i
+                                class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+                <div class="col-2 d-flex align-items-center gap-2 justify-content-end">
+                    <!-- <div class="language-picker language-picker--flags js-language-picker"
+                            data-trigger-class="li4-btn li4-btn--subtle js-tab-focus">
+                            <form action="" class="language-picker__form">
+                                <label for="language-picker-select">Select your language</label>
+
+                                <select name="language-picker-select" id="language-picker-select">
+                                    <option lang="de" value="deutsch">Deutsch</option>
+                                    <option lang="en" value="english" selected>English</option>
+                                    <option lang="fr" value="francais">Français</option>
+                                    <option lang="it" value="italiano">Italiano</option>
+                                </select>
+                            </form>
+                        </div>
+                        <button type="button" class="btn btn-primary header-btn bg px-5">Login</button> -->
+                    <div
+                        class="user d-flex align-items-center justify-content-center gap-2 rounded p-2 bg-white border-1">
+                        <img src="images/user.png" alt="">
+                        <span class="fs-6">Muhammad Hafiz</span>
+                    </div>
+                    <div class="notification rounded p-2 bg-white border-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M9.13158 19.2C9.76 19.6976 10.5905 20 11.5 20C12.4095 20 13.24 19.6976 13.8684 19.2M4.02369 13.9152C3.85553 14.9976 4.60632 15.7488 5.52527 16.1232C9.04869 17.5592 13.9513 17.5592 17.4747 16.1232C18.3937 15.7488 19.1445 14.9976 18.9763 13.9152C18.8737 13.2496 18.3629 12.696 17.9847 12.1552C17.4897 11.4376 17.4408 10.656 17.44 9.8232C17.4408 6.608 14.7818 4 11.5 4C8.21816 4 5.55921 6.608 5.55921 9.824C5.55921 10.656 5.51027 11.4384 5.01448 12.1552C4.63711 12.696 4.12711 13.2496 4.02369 13.9152Z"
+                                stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-fluid">
+            <div class="row pt-4">
+                <div class="col-2 px-4 sidebar-menu">
+                    <ul class="d-flex flex-column gap-4 py-2">
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M18 16.6842V12.2546C18 11.8977 17.9264 11.5445 17.7837 11.2165C17.641 10.8885 17.4322 10.5926 17.17 10.3467L12.9187 6.36184C12.6709 6.12953 12.3421 6 12.0003 6C11.6585 6 11.3298 6.12953 11.082 6.36184L6.83 10.3467C6.56777 10.5926 6.35896 10.8885 6.21627 11.2165C6.07358 11.5445 6 11.8977 6 12.2546V16.6842C6 17.0332 6.14048 17.3679 6.39052 17.6146C6.64057 17.8614 6.97971 18 7.33333 18H16.6667C17.0203 18 17.3594 17.8614 17.6095 17.6146C17.8595 17.3679 18 17.0332 18 16.6842Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg> Home</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M8.85 6C6.72375 6 5 7.72173 5 9.84548C5 13.691 9.55 17.1869 12 18C14.45 17.1869 19 13.691 19 9.84548C19 7.72173 17.2762 6 15.15 6C13.848 6 12.6965 6.64569 12 7.63398C11.6449 7.12896 11.1733 6.7168 10.625 6.43238C10.0767 6.14796 9.46784 5.99965 8.85 6Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg> Subscribed</a></li>
+                    </ul>
+                    <hr>
+                    <h3 class="fs-6 fw-bold py-2">You</h3>
+                    <ul class="d-flex flex-column gap-4 py-2">
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M8.42335 16.2426C9.40498 17.2243 10.6966 17.8352 12.0782 17.9712C13.4598 18.1072 14.8458 17.7599 16 16.9885C17.1542 16.2171 18.0052 15.0693 18.4079 13.7408C18.8107 12.4123 18.7403 10.9852 18.2088 9.70272C17.6773 8.42026 16.7175 7.3618 15.493 6.70772C14.2685 6.05363 12.855 5.8444 11.4936 6.11568C10.1321 6.38696 8.90679 7.12195 8.02651 8.19542C7.14622 9.26888 6.66541 10.6144 6.66602 12.0026V13.3333"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M5.33301 12L6.66634 13.3333L7.99968 12M11.9997 9.3333V12.6666H15.333"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg> History</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M11.333 9.33333V12.6667H14.6663" stroke="black" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg> Watch Later</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M12 17C11.1237 16.378 10.1092 15.9817 9.04541 15.8483C8.29093 15.6937 7.52226 15.6207 6.75243 15.6305C6.65393 15.6314 6.55623 15.6125 6.46498 15.5751C6.37373 15.5377 6.29073 15.4825 6.22077 15.4125C6.15081 15.3426 6.09529 15.2594 6.0574 15.1677C6.0195 15.0761 6 14.9777 6 14.8784L6.01362 7.75426C6.01321 7.5631 6.085 7.37896 6.2144 7.23926C6.3438 7.09956 6.5211 7.01478 6.71027 7.00214C7.49393 6.98644 8.27695 7.05705 9.04541 7.21274C10.108 7.35096 11.1217 7.74633 12 8.3651M12 17V8.3651M12 17C12.8763 16.378 13.8908 15.9817 14.9546 15.8483C15.7091 15.6937 16.4777 15.6207 17.2476 15.6305C17.3461 15.6314 17.4438 15.6125 17.535 15.5751C17.6263 15.5377 17.7093 15.4825 17.7792 15.4125C17.8492 15.3426 17.9047 15.2594 17.9426 15.1677C17.9805 15.0761 18 14.9777 18 14.8784L17.9857 7.75426C17.9862 7.56321 17.9145 7.37916 17.7852 7.23947C17.6559 7.09979 17.4788 7.01494 17.2897 7.00214C16.5061 6.98644 15.7231 7.05705 14.9546 7.21274C13.892 7.35096 12.8783 7.74633 12 8.3651"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg> My Learning</a></li>
+                    </ul>
+                    <hr>
+                    <h3 class="fs-6 fw-bold py-2">Explore</h3>
+                    <ul class="d-flex flex-column gap-4 py-2">
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M10.7337 6.05067C10.6793 6.01751 10.6171 6 10.5538 6C10.4905 6 10.4283 6.01751 10.3739 6.05067C10.3289 6.08714 10.2986 6.13923 10.2886 6.19708C10.2786 6.25492 10.2897 6.31449 10.3198 6.36452C11.4263 8.32428 11.6599 10.9948 10.1485 12.4672C9.56737 11.9673 9.10613 11.3376 8.80024 10.6265C8.24152 10.9441 7.77846 11.4123 7.46129 11.9802C7.14413 12.5482 6.98498 13.1942 7.00112 13.8482C7.02423 14.4247 7.1597 14.9906 7.39954 15.5128C7.63939 16.0349 7.97879 16.5027 8.39778 16.8887C8.81677 17.2747 9.30691 17.571 9.83939 17.7603C10.3719 17.9497 10.9359 18.0281 11.4985 17.9911C14.3942 17.9911 15.8966 16.1504 15.9949 13.8482C16.1122 11.0862 14.1967 7.68919 10.7337 6.05067Z"
+                                        stroke="black" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg> Trending</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M18 17H14.5714V6H18V17ZM15.4286 16.1538H17.1429V6.84615H15.4286V16.1538ZM13.7143 17H10.2857V9.38462H13.7143V17ZM11.1429 16.1538H12.8571V10.2308H11.1429V16.1538ZM9.42857 17H6V11.9231H9.42857V17Z"
+                                        fill="black" />
+                                </svg> Levels</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M7 9.5C7 7.7325 7 6.84812 7.54938 6.29937C8.09813 5.75 8.9825 5.75 10.75 5.75H13.25C15.0175 5.75 15.9019 5.75 16.4506 6.29937C17 6.84812 17 7.7325 17 9.5V14.5C17 16.2675 17 17.1519 16.4506 17.7006C15.9019 18.25 15.0175 18.25 13.25 18.25H10.75C8.9825 18.25 8.09813 18.25 7.54938 17.7006C7 17.1519 7 16.2675 7 14.5V9.5Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M16.9363 14.5H9.43625C8.855 14.5 8.56437 14.5 8.32562 14.5637C8.00769 14.649 7.71781 14.8165 7.48511 15.0493C7.25241 15.2821 7.0851 15.572 7 15.89"
+                                        stroke="black" />
+                                    <path d="M9.5 8.875H14.5M9.5 11.0625H12.625" stroke="black"
+                                        stroke-linecap="round" />
+                                </svg> Subjects</a></li>
+                    </ul>
+                    <hr>
+                    <h3 class="fs-6 fw-bold py-2">More from Learnest</h3>
+                    <ul class="d-flex flex-column gap-4 py-2">
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M9.96496 8.30867L10.5535 6.00653H9.83594V8.35375C9.86095 8.34525 9.88597 8.33676 9.91032 8.32827C9.92876 8.32174 9.94719 8.3152 9.96496 8.30867Z"
+                                        fill="black" />
+                                    <path
+                                        d="M11.139 7.54761L11.7104 6.00653H10.9936L10.7803 7.85791C10.8665 7.79389 10.9488 7.72595 11.0278 7.65344C11.066 7.61947 11.1028 7.58354 11.139 7.54761Z"
+                                        fill="black" />
+                                    <path d="M12.8354 6.00653H12.1179L11.4307 8.8143L12.8354 6.00653Z" fill="black" />
+                                    <path
+                                        d="M17.6332 10.4057C17.5371 10.294 17.4416 10.1823 17.3455 10.0706C16.2745 8.82215 15.212 7.56721 14.1371 6.32141C13.9942 6.15613 13.8362 5.98824 13.6006 6.00065C13.4538 6.00849 13.2688 6.06533 13.2003 6.20774C13.1944 6.22015 11.6659 9.40095 11.2295 10.3097L11.2262 10.3083L11.2327 10.3005C11.2327 10.3005 11.2327 10.2999 11.2321 10.2999C11.2406 10.2404 11.2452 10.181 11.2452 10.1195C11.2426 9.71909 11.0616 9.3611 10.7766 9.12004C10.7687 9.11285 10.7614 9.10632 10.7529 9.10044C10.7417 9.09064 10.7305 9.08215 10.7186 9.073C10.7719 9.02727 10.8213 8.97763 10.8667 8.9234C10.8825 8.90577 10.8964 8.88813 10.9108 8.86918C11.0813 8.64511 11.1814 8.36616 11.1801 8.06435C11.1801 7.95394 11.1649 7.84615 11.1386 7.74359C11.1024 7.77952 11.0655 7.81545 11.0274 7.84942C10.9411 7.92847 10.8503 8.00294 10.7555 8.07219C10.6429 8.15581 10.5244 8.23159 10.4013 8.30018C10.346 8.33154 10.2901 8.36159 10.2322 8.38968H10.2308C10.219 8.39556 10.2085 8.40013 10.1966 8.40601C10.1216 8.44129 10.0445 8.47395 9.96621 8.504C9.94778 8.51119 9.92935 8.51772 9.91026 8.52425C9.8859 8.53275 9.86089 8.54124 9.83587 8.54973C9.78321 8.56737 9.72923 8.5837 9.67525 8.59873C9.6114 8.61636 9.54689 8.6327 9.48106 8.64641C9.4567 8.65164 9.43235 8.65687 9.40865 8.66144L9.27699 6.27764C9.27699 6.12412 9.16311 6 9.02158 6C8.88005 6 8.76682 6.12412 8.76682 6.27764L8.89848 8.76204C8.88597 8.76662 8.87347 8.77119 8.8603 8.77576C8.82146 8.79079 8.78394 8.80647 8.74773 8.82476C8.69705 8.84893 8.64965 8.87702 8.60291 8.90707C8.51799 8.9626 8.439 9.02662 8.36922 9.09848C8.28233 9.18798 8.20794 9.28924 8.14804 9.39964C8.05983 9.56296 8.00388 9.74588 7.99005 9.9399C7.98742 9.97583 7.9861 10.0111 7.9861 10.0477V10.0542C7.9861 10.0588 7.9861 10.0621 7.98676 10.0653C7.98676 10.083 7.98808 10.0993 7.98874 10.1169C7.99137 10.1574 7.99466 10.1973 8.00059 10.2365C7.96241 10.2424 7.92488 10.2502 7.88736 10.2593C7.85708 10.2665 7.8268 10.275 7.79718 10.2842C7.77085 10.292 7.74517 10.3012 7.71884 10.311C7.69383 10.3208 7.66881 10.3312 7.6438 10.343C7.63722 10.3456 7.63063 10.3488 7.62405 10.3521C7.62405 10.3521 7.62076 10.3534 7.61944 10.3541C7.57534 10.3756 7.53123 10.3985 7.4891 10.4253C7.47594 10.4331 7.46343 10.4416 7.45026 10.4501C7.41801 10.4723 7.38641 10.4952 7.35613 10.5194C7.33111 10.5403 7.30676 10.5612 7.28306 10.5834C7.26331 10.601 7.24488 10.62 7.22645 10.6389C7.13561 10.7349 7.05859 10.8453 7 10.9649H7.00527C7.03028 10.9629 7.05595 10.9623 7.08163 10.9623C7.27977 10.961 7.47133 10.991 7.65104 11.0465C7.66881 11.0518 7.68659 11.0577 7.70436 11.0635C7.70436 11.0635 8.68388 11.4124 8.93008 12.506C9.0071 12.8496 9.12295 13.1834 9.29345 13.4918C9.29345 13.4918 10.4928 16.2394 13.4755 16.082V17.9895L14.224 17.2683L14.983 18V15.7821C15.0198 15.7135 17.4035 11.3653 17.6332 10.9662C17.8649 10.5638 17.6332 10.4057 17.6332 10.4057ZM8.98998 9.67924C9.02289 9.67271 9.05449 9.6701 9.08609 9.6714C9.1901 9.67271 9.28555 9.71125 9.35928 9.77397C9.46921 9.86739 9.53109 10.0137 9.50541 10.1725C9.47448 10.3593 9.3178 10.5063 9.12888 10.5272C8.83923 10.5599 8.59896 10.3097 8.65228 10.0189C8.68388 9.84975 8.82014 9.71256 8.98998 9.67924Z"
+                                        fill="black" />
+                                </svg> Learnest Premium</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M9.96496 8.30867L10.5535 6.00653H9.83594V8.35375C9.86095 8.34525 9.88597 8.33676 9.91032 8.32827C9.92876 8.32174 9.94719 8.3152 9.96496 8.30867Z"
+                                        fill="black" />
+                                    <path
+                                        d="M11.139 7.54761L11.7104 6.00653H10.9936L10.7803 7.85791C10.8665 7.79389 10.9488 7.72595 11.0278 7.65344C11.066 7.61947 11.1028 7.58354 11.139 7.54761Z"
+                                        fill="black" />
+                                    <path d="M12.8354 6.00653H12.1179L11.4307 8.8143L12.8354 6.00653Z" fill="black" />
+                                    <path
+                                        d="M17.6332 10.4057C17.5371 10.294 17.4416 10.1823 17.3455 10.0706C16.2745 8.82215 15.212 7.56721 14.1371 6.32141C13.9942 6.15613 13.8362 5.98824 13.6006 6.00065C13.4538 6.00849 13.2688 6.06533 13.2003 6.20774C13.1944 6.22015 11.6659 9.40095 11.2295 10.3097L11.2262 10.3083L11.2327 10.3005C11.2327 10.3005 11.2327 10.2999 11.2321 10.2999C11.2406 10.2404 11.2452 10.181 11.2452 10.1195C11.2426 9.71909 11.0616 9.3611 10.7766 9.12004C10.7687 9.11285 10.7614 9.10632 10.7529 9.10044C10.7417 9.09064 10.7305 9.08215 10.7186 9.073C10.7719 9.02727 10.8213 8.97763 10.8667 8.9234C10.8825 8.90577 10.8964 8.88813 10.9108 8.86918C11.0813 8.64511 11.1814 8.36616 11.1801 8.06435C11.1801 7.95394 11.1649 7.84615 11.1386 7.74359C11.1024 7.77952 11.0655 7.81545 11.0274 7.84942C10.9411 7.92847 10.8503 8.00294 10.7555 8.07219C10.6429 8.15581 10.5244 8.23159 10.4013 8.30018C10.346 8.33154 10.2901 8.36159 10.2322 8.38968H10.2308C10.219 8.39556 10.2085 8.40013 10.1966 8.40601C10.1216 8.44129 10.0445 8.47395 9.96621 8.504C9.94778 8.51119 9.92935 8.51772 9.91026 8.52425C9.8859 8.53275 9.86089 8.54124 9.83587 8.54973C9.78321 8.56737 9.72923 8.5837 9.67525 8.59873C9.6114 8.61636 9.54689 8.6327 9.48106 8.64641C9.4567 8.65164 9.43235 8.65687 9.40865 8.66144L9.27699 6.27764C9.27699 6.12412 9.16311 6 9.02158 6C8.88005 6 8.76682 6.12412 8.76682 6.27764L8.89848 8.76204C8.88597 8.76662 8.87347 8.77119 8.8603 8.77576C8.82146 8.79079 8.78394 8.80647 8.74773 8.82476C8.69705 8.84893 8.64965 8.87702 8.60291 8.90707C8.51799 8.9626 8.439 9.02662 8.36922 9.09848C8.28233 9.18798 8.20794 9.28924 8.14804 9.39964C8.05983 9.56296 8.00388 9.74588 7.99005 9.9399C7.98742 9.97583 7.9861 10.0111 7.9861 10.0477V10.0542C7.9861 10.0588 7.9861 10.0621 7.98676 10.0653C7.98676 10.083 7.98808 10.0993 7.98874 10.1169C7.99137 10.1574 7.99466 10.1973 8.00059 10.2365C7.96241 10.2424 7.92488 10.2502 7.88736 10.2593C7.85708 10.2665 7.8268 10.275 7.79718 10.2842C7.77085 10.292 7.74517 10.3012 7.71884 10.311C7.69383 10.3208 7.66881 10.3312 7.6438 10.343C7.63722 10.3456 7.63063 10.3488 7.62405 10.3521C7.62405 10.3521 7.62076 10.3534 7.61944 10.3541C7.57534 10.3756 7.53123 10.3985 7.4891 10.4253C7.47594 10.4331 7.46343 10.4416 7.45026 10.4501C7.41801 10.4723 7.38641 10.4952 7.35613 10.5194C7.33111 10.5403 7.30676 10.5612 7.28306 10.5834C7.26331 10.601 7.24488 10.62 7.22645 10.6389C7.13561 10.7349 7.05859 10.8453 7 10.9649H7.00527C7.03028 10.9629 7.05595 10.9623 7.08163 10.9623C7.27977 10.961 7.47133 10.991 7.65104 11.0465C7.66881 11.0518 7.68659 11.0577 7.70436 11.0635C7.70436 11.0635 8.68388 11.4124 8.93008 12.506C9.0071 12.8496 9.12295 13.1834 9.29345 13.4918C9.29345 13.4918 10.4928 16.2394 13.4755 16.082V17.9895L14.224 17.2683L14.983 18V15.7821C15.0198 15.7135 17.4035 11.3653 17.6332 10.9662C17.8649 10.5638 17.6332 10.4057 17.6332 10.4057ZM8.98998 9.67924C9.02289 9.67271 9.05449 9.6701 9.08609 9.6714C9.1901 9.67271 9.28555 9.71125 9.35928 9.77397C9.46921 9.86739 9.53109 10.0137 9.50541 10.1725C9.47448 10.3593 9.3178 10.5063 9.12888 10.5272C8.83923 10.5599 8.59896 10.3097 8.65228 10.0189C8.68388 9.84975 8.82014 9.71256 8.98998 9.67924Z"
+                                        fill="black" />
+                                </svg> Learnest Advance</a></li>
+                    </ul>
+                    <hr>
+                    <ul class="d-flex flex-column gap-4 py-2">
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M17.2583 12.354L18.1623 13.159C18.3292 13.2983 18.4408 13.4928 18.4767 13.7072C18.5127 13.9216 18.4707 14.1419 18.3583 14.328L17.2683 16.19C17.1837 16.3325 17.063 16.4502 16.9183 16.531C16.7719 16.612 16.6076 16.655 16.4403 16.656C16.3365 16.6566 16.2333 16.6411 16.1343 16.61L14.9773 16.228C14.7746 16.358 14.564 16.4743 14.3453 16.577L14.1023 17.75C14.0573 17.9658 13.9372 18.1586 13.7633 18.294C13.5872 18.4318 13.3689 18.5046 13.1453 18.5H10.8883C10.6647 18.5046 10.4464 18.4318 10.2703 18.294C10.0968 18.1584 9.977 17.9656 9.9323 17.75L9.6883 16.577C9.4725 16.4729 9.26312 16.3561 9.0613 16.227L7.9003 16.61C7.8013 16.6411 7.69807 16.6566 7.5943 16.656C7.42736 16.6548 7.26337 16.6118 7.1173 16.531C6.97274 16.4504 6.852 16.3332 6.7673 16.191L5.6383 14.328C5.52093 14.1402 5.47608 13.916 5.51216 13.6975C5.54824 13.479 5.66278 13.2811 5.8343 13.141L6.7373 12V11.646L5.8333 10.841C5.66636 10.7017 5.55482 10.5072 5.51887 10.2928C5.48291 10.0783 5.52493 9.85813 5.6373 9.67199L6.7663 7.80999C6.85086 7.66746 6.97161 7.54982 7.1163 7.46899C7.26237 7.38816 7.42636 7.34519 7.5933 7.34399C7.69613 7.33751 7.79935 7.34695 7.8993 7.37199L9.0373 7.77199C9.24063 7.64199 9.4513 7.52566 9.6693 7.42299L9.9133 6.24999C9.958 6.03436 10.0778 5.84159 10.2513 5.70599C10.4274 5.56814 10.6457 5.49537 10.8693 5.49999H13.1073C13.3309 5.49537 13.5492 5.56814 13.7253 5.70599C13.9003 5.84299 14.0203 6.03599 14.0633 6.24999L14.3073 7.42299C14.524 7.52633 14.733 7.64299 14.9343 7.77299L16.0963 7.39099C16.2253 7.34904 16.3615 7.33431 16.4965 7.34774C16.6314 7.36116 16.7621 7.40245 16.8803 7.46899C17.0253 7.55099 17.1453 7.66899 17.2303 7.80899L18.3583 9.67199C18.4772 9.85822 18.5244 10.0814 18.4909 10.2998C18.4574 10.5182 18.3456 10.717 18.1763 10.859L17.2583 11.641V12.354Z"
+                                        stroke="black" />
+                                    <path
+                                        d="M14.5 12C14.5 12.663 14.2366 13.2989 13.7678 13.7678C13.2989 14.2366 12.663 14.5 12 14.5C11.337 14.5 10.7011 14.2366 10.2322 13.7678C9.76339 13.2989 9.5 12.663 9.5 12C9.5 11.337 9.76339 10.7011 10.2322 10.2322C10.7011 9.76339 11.337 9.5 12 9.5C12.663 9.5 13.2989 9.76339 13.7678 10.2322C14.2366 10.7011 14.5 11.337 14.5 12Z"
+                                        stroke="black" />
+                                </svg> Setting</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white" />
+                                    <path
+                                        d="M12 5C10.6155 5 9.26216 5.41054 8.11101 6.17971C6.95987 6.94888 6.06266 8.04213 5.53285 9.32122C5.00303 10.6003 4.86441 12.0078 5.13451 13.3656C5.4046 14.7235 6.07129 15.9708 7.05026 16.9497C8.02922 17.9287 9.2765 18.5954 10.6344 18.8655C11.9922 19.1356 13.3997 18.997 14.6788 18.4672C15.9579 17.9373 17.0511 17.0401 17.8203 15.889C18.5895 14.7378 19 13.3845 19 12C19 10.1435 18.2625 8.36301 16.9497 7.05025C15.637 5.7375 13.8565 5 12 5ZM12 18C10.8133 18 9.65328 17.6481 8.66658 16.9888C7.67989 16.3295 6.91085 15.3925 6.45673 14.2961C6.0026 13.1997 5.88378 11.9933 6.11529 10.8295C6.3468 9.66557 6.91825 8.59647 7.75736 7.75736C8.59648 6.91824 9.66558 6.3468 10.8295 6.11529C11.9933 5.88378 13.1997 6.0026 14.2961 6.45672C15.3925 6.91085 16.3295 7.67988 16.9888 8.66658C17.6481 9.65327 18 10.8133 18 12C18 13.5913 17.3679 15.1174 16.2426 16.2426C15.1174 17.3679 13.5913 18 12 18Z"
+                                        fill="black" />
+                                    <path
+                                        d="M12 16.5C12.4142 16.5 12.75 16.1642 12.75 15.75C12.75 15.3358 12.4142 15 12 15C11.5858 15 11.25 15.3358 11.25 15.75C11.25 16.1642 11.5858 16.5 12 16.5Z"
+                                        fill="black" />
+                                    <path
+                                        d="M12.5 8.00001H11.75C11.4543 7.99935 11.1615 8.05709 10.8882 8.16993C10.6149 8.28277 10.3666 8.44848 10.1575 8.65755C9.94848 8.86661 9.78277 9.11491 9.66993 9.38819C9.55709 9.66147 9.49935 9.95435 9.50001 10.25V10.5H10.5V10.25C10.5 9.91848 10.6317 9.60054 10.8661 9.36612C11.1005 9.1317 11.4185 9.00001 11.75 9.00001H12.5C12.8315 9.00001 13.1495 9.1317 13.3839 9.36612C13.6183 9.60054 13.75 9.91848 13.75 10.25C13.75 10.5815 13.6183 10.8995 13.3839 11.1339C13.1495 11.3683 12.8315 11.5 12.5 11.5H11.5V13.75H12.5V12.5C13.0967 12.5 13.669 12.263 14.091 11.841C14.513 11.419 14.75 10.8467 14.75 10.25C14.75 9.65327 14.513 9.08097 14.091 8.65902C13.669 8.23706 13.0967 8.00001 12.5 8.00001Z"
+                                        fill="black" />
+                                </svg> Help</a></li>
+                        <li><a href=""
+                                class="d-flex align-items-center gap-2 text-decoration-none fs-6 text-black py-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <rect width="24" height="24" rx="5" fill="white"/>
+                                    <path d="M8.673 15.8462L6 18V6.61538C6 6.45217 6.06321 6.29565 6.17574 6.18024C6.28826 6.06483 6.44087 6 6.6 6H17.4C17.5591 6 17.7117 6.06483 17.8243 6.18024C17.9368 6.29565 18 6.45217 18 6.61538V15.2308C18 15.394 17.9368 15.5505 17.8243 15.6659C17.7117 15.7813 17.5591 15.8462 17.4 15.8462H8.673ZM7.2 15.4677L8.2578 14.6154H16.8V7.23077H7.2V15.4677ZM11.4 12.1538H12.6V13.3846H11.4V12.1538ZM11.4 8.46154H12.6V11.5385H11.4V8.46154Z" fill="black"/>
+                                  </svg> Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="all-videos col-10 p-3 bg-white">
+                    <div class="tags d-flex justify-content-between gap-4">
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            All
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            English
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Maths
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Accounts
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Malay
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            IT & Software
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Data Science
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Soft Skills
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            HR & L&D
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Business
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Office Productivity
+                        </div>
+                        <div class="tag fs-6 text-dark px-3 py-2 bg-light fw-mid">
+                            Marketing
+                        </div>
+                    </div>
+                    <div class="videos d-flex flex-wrap py-4">
+                        <div class="col-3 item card">
+                            <a href="video-detail.html"><img src="images/courses-img.png" alt=""></a>
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 item card">
+                            <img src="images/courses-img.png" alt="">
+                            <div class="content p-4">
+                                <h3 class="fs-6">100 days of code: the complete python pro edition</h3>
+                                <div class="subject fs-6 text-dark">Stephen Maarek | English learner </div>
+                                <div class="row mt-4">
+                                    <div class="title px-0 col-6 fs-8">
+                                        Course Progress
+                                    </div>
+                                    <div class="percent px-0 col-6 text-end fs-8">
+                                        80%
+                                    </div>
+                                </div>
+                                <div class="range bg-light mt-2 rounded">
+                                    <div class="bar w-75 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/languagePicker.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/tab.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        formPrevent();
+    </script>
+</body>
+
+</html>
